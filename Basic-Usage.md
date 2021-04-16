@@ -2,7 +2,7 @@
 
 ## Installation
 
-The extension is easy to install for Inkscape 1.0 and above.
+### Inkscape 1.0 and above.
 
 Download the archive and extract it such that all of the files are
 contained in a *sub-folder* of your extensions folder.
@@ -18,6 +18,13 @@ On windows it's usually:
 `c:\Users\<username>\AppData\Roaming\inkscape/extensions`
 
 You should then have all of the files in the sub-folder (I call mine `living-hinge`)
+
+### Inkscape 0.92+
+
+Inkscape versions below 1.0 have slight differences in the extensions API. Download
+the compatible release, and extract the files `living_hinge.py` and `living_hinge.inx`
+into your extensions folder, the same as described above. *Do not place them into
+a sub-folder, Inkscape will not see them*.
 
 ## Usage
 

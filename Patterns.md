@@ -21,8 +21,10 @@ The following patterns are available in the extension:
 
 ![Straight lattice](https://raw.githubusercontent.com/buxtronix/living-hinge/master/images/straight-lattice.png)
 
-Horizontal rectangles across the material are a great general purpose pattern. The following
-specific parameter is available:
+Horizontal rectangles across the material are a great general purpose pattern with
+great flexibility and low rigidity.
+
+The following specific parameter is available:
 
 | Parameter | Description |
 |-----------|-------------|
@@ -32,8 +34,11 @@ specific parameter is available:
 
 ![Diamond lattice](https://raw.githubusercontent.com/buxtronix/living-hinge/master/images/diamond-lattice.png)
 
-Flattened diamond patterns allow some compression down the pattern. The following
-specific parameter is available:
+Flattened diamond patterns are moderately flexible though quite fragile. They allow some
+compression down the pattern. The holes allow them to be seen through, making them
+suitable for e.g lampshades.
+
+The following specific parameter is available:
 
 | Parameter | Description |
 |-----------|-------------|
@@ -43,11 +48,15 @@ specific parameter is available:
 
 ![Cross lattice](https://raw.githubusercontent.com/buxtronix/living-hinge/master/images/cross-lattice.png)
 
+This pattern is moderately flexible with good spring and also allows some torsion (twisting) movement.
+
 No specific parameters are available.
 
 #### Wavy lattice
 
 ![Wavy lattice](https://raw.githubusercontent.com/buxtronix/living-hinge/master/images/wavy-lattice.png)
+
+This pattern is very flexible along the lines.
 
 No specific parameters are available.
 
